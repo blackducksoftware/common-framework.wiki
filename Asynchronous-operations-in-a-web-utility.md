@@ -24,4 +24,4 @@ How to make a task trackable (GWT client-side):
 
 1. In the RPC classes (*Service and *ServiceAsyc classes), replace the single long-running method (say, generateReport()) with two:
     a. One to initiate the long-running task (initiateReportGeneration())
-    b. One to check on progress (checkProgress())
+b. One to check on progress (checkProgress())
