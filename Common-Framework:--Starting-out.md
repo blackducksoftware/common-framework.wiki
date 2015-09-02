@@ -18,14 +18,14 @@ The actual configuration file must contain certain basic keys.  The advantage of
 
 **Protex**
 
-protex.server.name=
-protex.user.name=
-protex.password=
+protex.server.name
+protex.user.name
+protex.password
 
 **Code Center**
 
-cc.server.name=
-cc.user.name=	
-cc.password=
+cc.server.name
+cc.user.name	
+cc.password
 
 You can specify both in one configuration file if your utility needs to connect to a Protex AND a Code Center server.  See main page for working with multiple code center servers.
