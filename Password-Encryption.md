@@ -11,4 +11,9 @@ Users will enter plain text passwords into the config file, and the utility will
 
 ## Creating a New Configuration File
 When creating a new config file, the user enters the plain text password in the value of the *.password property. 
+
 _Note:_ If no encryption is wanted, insert: *.password.isencrypted=false.
+
+## Changing a Password
+ To change a password, the user changes the *.password value to the plain text password. If he wants the password to be automatically encrypted, he removes the *.password.isencrypted property. If he wants the password to be left in plain text, he sets *.password.isencrypted=false.
+ All password properties must be of the pattern *.password. All properties of the form *.password must be passwords that are subject to these encryption rules.
