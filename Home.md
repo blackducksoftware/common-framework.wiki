@@ -24,3 +24,5 @@ Connector for 6.x SDK:  https://bintray.com/bds/tools/cf-6x-connector/view
 Connector for 7.x SDK:  https://bintray.com/bds/tools/cf-7x-connector/view
 
 Please continue to [Starting Out](https://github.com/blackducksoftware/common-framework/wiki/Common-Framework:--Starting-out) for implementation details.
+
+If combining with a GWT utility/application, GWT documentation [here](https://github.com/blackducksoftware/common-framework/wiki/Using-Common-Framework-with-GWT)
