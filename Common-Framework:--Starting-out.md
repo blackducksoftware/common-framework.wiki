@@ -33,7 +33,7 @@ cc.password
 You can specify both in one configuration file if your utility needs to connect to a Protex AND a Code Center server.  See main page for working with multiple code center servers.
 
 ## More uses for the Configuration Manager
-Beyond using the manager for instantiating the Protex or Code Center wrappers and retrieving the [https://github.com/blackducksoftware/common-framework/wiki/Default-Configuration-Manager-property-keys](default) connection values you can also use it as an all purpose bean to bring in additional property values.  One common adaption among the utilities is to extend the manager and load in custom properties.
+Beyond using the manager for instantiating the Protex or Code Center wrappers and retrieving the [default](https://github.com/blackducksoftware/common-framework/wiki/Default-Configuration-Manager-property-keys) connection values you can also use it as an all purpose bean to bring in additional property values.  One common adaption among the utilities is to extend the manager and load in custom properties.
 
 We can extend and make our own with a private init and loaded a few custom keys:
 
