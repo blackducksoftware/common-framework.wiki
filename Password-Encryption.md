@@ -51,4 +51,4 @@ The most common way to support additional passwords in a client utility is to us
 		protexDbPassword = configurationPassword.getPlainText(); 
 	
 	}
-}
+    }
