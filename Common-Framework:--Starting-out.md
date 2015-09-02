@@ -35,12 +35,17 @@ You can specify both in one configuration file if your utility needs to connect 
 ## More uses for the Configuration Manager
 Beyond using the manager for instantiating the Protex or Code Center wrappers you can also use it as an all purpose bean to bring in additional property values.  One common adaption among the utilities is to extend the manager and load in custom properties.
 
-For example in ID Utilities we have the following:
+We can extend and make our own with a private init and loaded a few custom keys:
 
-We extended and made our own with a private init and loaded a few custom keys:
+`public class MyConfigClass extends ConfigurationManager
 
-'public class IDUtilConfig extends ConfigurationManager
+then use the super class getProperty() which is a required property and will throw an Exception.
 
-then
+`projName = getProperty("key");
 
-'projName = getProperty(IDUtilsConstants.PROJECT_NAME);
+or we can use a more advanced, but optional property loader:
+
+`myEmailProtocol.setEmailProtocol(getOptionalProperty("key","smtp", String.class));
+
+which sets our custom key to the user specified email protocol and a default of 'smtp'.
+
