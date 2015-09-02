@@ -34,3 +34,16 @@ The property *.password.isplaintext, if present, will determine whether the util
 
  If the property *.password.isplaintext is missing, then the config file is treated as a non-legacy file, handled as described above. For plain text passwords, this will work fine. For base64 encoded passwords, this will produce an invalid encrypted password. When a utility encounters a non-encrypted password that matches the base64-encoded pattern, it will write a warning to the log which should make it easier to troubleshoot this scenario.
  All *.password.isplaintext properties will be removed. If it does not exist, the isencrypted property will be inserted. *.password.isencrypted properties are not automatically modified.
+
+## JVM Support
+The password encryption / decryption feature has been tested on Oracle JVMs only. Correct operation on IBM JVMs cannot be guaranteed at this time. If you are running on an IBM JVM, and you receive an error encrypting/decrypting passwords, you can change the passwords to plain text and set <prefix>.password.isencrypted=false to avoid the need to encrypt or decrypt.
+
+## Client (Utility) Code Changes
+The "standard passwords" protex.password and cc.password are decrypted by ConfigurationManager, so client code does not need to change for these.
+The most common way to support additional passwords in a client utility is to use code like this in the ConfigurationManager subclass:
+
+`import soleng.framework.core.config.ConfigurationPassword;`
+`ConfigurationPassword configurationPassword = ConfigurationPassword.createFromProperty(getProps(), "protex.db"); // Read the value of protex.db.password`
+`if (configurationPassword.getPlainText() != null) { // if it is an optional property, use a test like this to test to see if the property was set or not`
+`protexDbPassword = configurationPassword.getPlainText(); // get the plain text value of the password (even if it was encrypted in the property file)`
+}
