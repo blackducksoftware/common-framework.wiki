@@ -49,3 +49,10 @@ or we can use a more advanced, but optional property loader:
 
 which sets our custom key to the user specified email protocol and a default of 'smtp'.
 
+## Password Encryption
+
+Using the common framework also enables automatic password encryption by default.  All passwords specified in the configuration file will be automatically encrypted and the specified configuration file will change with the original ASCII password replaced by encrypted text.
+
+Please see the Password Encryption page for the full explanation.
+
+
