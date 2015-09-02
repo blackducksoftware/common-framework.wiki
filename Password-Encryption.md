@@ -43,8 +43,12 @@ The "standard passwords" protex.password and cc.password are decrypted by Config
 The most common way to support additional passwords in a client utility is to use code like this in the ConfigurationManager subclass:
 
 	import soleng.framework.core.config.ConfigurationPassword;
-	ConfigurationPassword configurationPassword = ConfigurationPassword.createFromProperty(getProps(), "protex.db"); // Read the value of protex.db.password
-	if (configurationPassword.getPlainText() != null) { // if it is an optional property, use a test like this to test to see if the property was set or not
-	protexDbPassword = configurationPassword.getPlainText(); // get the plain text value of the password (even if it was encrypted in the property file)
+	// Read the value of protex.db.password
+	ConfigurationPassword configurationPassword = ConfigurationPassword.createFromProperty(getProps(), "protex.db"); 
+	// if it is an optional property, use a test like this to test to see if the property was set or not
+	if (configurationPassword.getPlainText() != null) { 
+		// get the plain text value of the password (even if it was encrypted in the property file)
+		protexDbPassword = configurationPassword.getPlainText(); 
+	
 	}
 }
