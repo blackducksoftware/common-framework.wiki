@@ -31,3 +31,16 @@ cc.user.name
 cc.password
 
 You can specify both in one configuration file if your utility needs to connect to a Protex AND a Code Center server.  See main page for working with multiple code center servers.
+
+## More uses for the Configuration Manager
+Beyond using the manager for instantiating the Protex or Code Center wrappers you can also use it as an all purpose bean to bring in additional property values.  One common adaption among the utilities is to extend the manager and load in custom properties.
+
+For example in ID Utilities we have the following:
+
+We extended and made our own with a private init and loaded a few custom keys:
+
+'public class IDUtilConfig extends ConfigurationManager
+
+then
+
+'projName = getProperty(IDUtilsConstants.PROJECT_NAME);
