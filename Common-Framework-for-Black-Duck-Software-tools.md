@@ -16,4 +16,11 @@ Connectors contain actual SDK connectivity and have dependencies on the Protex a
 
 ## Usage
 
-As a user you specify which connector you wish to use, they are broken down by major version of our SDK, and the connectors themselves bring in the remaining transitive dependencies.  Please see below for actual examples.
+As a user you specify which connector you wish to use, they are broken down by major version of our SDK, and the connectors themselves bring in the remaining transitive dependencies.  Libraries for the base and connectors are available on the Black Duck Bintray site and JCenter.  
+
+If you do not wish to build the code directly, please use the following links to get the dependency information for your platform:
+
+Connector for 6.x SDK:  https://bintray.com/bds/tools/cf-6x-connector/view
+Connector for 7.x SDK:  https://bintray.com/bds/tools/cf-7x-connector/view
+
+Please continue [Starting Out](https://github.com/blackducksoftware/common-framework/wiki/Common-Framework:--Starting-out) for implementation details.
