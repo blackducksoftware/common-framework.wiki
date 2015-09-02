@@ -63,11 +63,11 @@ Some relevant classes:
 * Configuration file reading/writing is now delegated by ConfigurationManager to soleng.framework.core.config.ConfigurationFile.
 * A password property and its associated meta-properties are managed by soleng.framework.core.config.ConfigurationPassword.
 * Password encryption, decryption, encoding, and decoding are performed via static methods in soleng.framework.core.encryption.Password
-* * They KeyStore files Sun-Key.jceks (for standard JVMs) and IBK-Key.jceks (for IBM JVMs) are in the common-framework jar file, and are found by Password via the classpath.
-* * The key file password is the value of KEY_PASSWORD_STRING in soleng.framework.core.encryption.Password.java.
-* * Encryption algorithm: DES
-* * Encryption mode: ECB
-* * Encryption padding: NoPadding
+    * They KeyStore files Sun-Key.jceks (for standard JVMs) and IBK-Key.jceks (for IBM JVMs) are in the common-framework jar file, and are found by Password via the classpath.
+    * The key file password is the value of KEY_PASSWORD_STRING in soleng.framework.core.encryption.Password.java.
+    * Encryption algorithm: DES
+    * Encryption mode: ECB
+    * Encryption padding: NoPadding
 
 ## Potential Dependency Issue: NoSuchMethodError on Base64.isBase64() 
 The method Base64.isBase64() has been used for some time in Common Framework, but Common Framework 1.4.4 (and later) calls Base64.isBase64() under different circumstances than earlier versions did. It is possible to have had a dependency version conflict over the apache commons-codec library that was not noticed before upgrading to Common Framework 1.4.4 (because Base64.isBase64() was not called) that becomes noticeable upon upgrading to Common Framework 1.4.4 (because now Base64.isBase64() is called. Base64.isBase64() was added in version apache commons-codec version 1.5, so this version conflict can occur in utilities that have an indirect dependency (such as through apache POI) on an older version of commons-codec.
