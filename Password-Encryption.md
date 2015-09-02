@@ -71,7 +71,10 @@ Some relevant classes:
 
 ## Potential Dependency Issue: NoSuchMethodError on Base64.isBase64() 
 The method Base64.isBase64() has been used for some time in Common Framework, but Common Framework 1.4.4 (and later) calls Base64.isBase64() under different circumstances than earlier versions did. It is possible to have had a dependency version conflict over the apache commons-codec library that was not noticed before upgrading to Common Framework 1.4.4 (because Base64.isBase64() was not called) that becomes noticeable upon upgrading to Common Framework 1.4.4 (because now Base64.isBase64() is called. Base64.isBase64() was added in version apache commons-codec version 1.5, so this version conflict can occur in utilities that have an indirect dependency (such as through apache POI) on an older version of commons-codec.
+
 A temporary workaround is to, for each password in the config file, do either of the following:
-If you want the password stored as plain text: Change the password to plain text, and include the <prefix>.password.isencrypted=false property.
-If you want the password encrypted: Change the password to its base64-encoded value, and include the <prefix>.password.isplaintext=false property.
+
+* If you want the password stored as plain text: Change the password to plain text, and include the <prefix>.password.isencrypted=false property.
+* If you want the password encrypted: Change the password to its base64-encoded value, and include the <prefix>.password.isplaintext=false property.
+
 The solution is to modify the utilities pom.xml to force it to build with Common Framework's commons-codec dependency.
