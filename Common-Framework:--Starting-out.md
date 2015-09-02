@@ -1,4 +1,4 @@
-## ## Configuration Manager
+## Configuration Manager
 
 To get connected to an existing Black Duck Protex or Code Center using a configuration file is a simple two line operation.  You must first create a Configuration Manager which houses all your configuration options for the utility you are writing and then specify which type of Black Duck application you wish to connect to.  The APPLICATION enumeration will let you choose.  
 
