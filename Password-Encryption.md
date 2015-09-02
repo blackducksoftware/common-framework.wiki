@@ -8,3 +8,7 @@ Password encryption works as follows:
 *.password.isencrypted=true means: this password is already encrypted.
 *.password.isencrypted=false means: do not encrypt this password
 Users will enter plain text passwords into the config file, and the utility will automatically replace them in-place with encrypted passwords (setting the new *.password.isencrypted property to true as it does it) unless it finds *.password.isencrypted=false.
+
+## Creating a New Configuration File
+When creating a new config file, the user enters the plain text password in the value of the *.password property. 
+_Note:_ If no encryption is wanted, insert: *.password.isencrypted=false.
