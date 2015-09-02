@@ -2,6 +2,7 @@ You can use anything in any package under soleng.framework.core from GWT clients
 Edit pom.xml. In addition to the normal common-framework <dependency>, you also need a second common-framework dependency that specifies <classifier>sources</classifier>. 
 
 For example: 
+
     <dependency>
     <groupId>com.blackducksoftware.soleng</groupId>
     <artifactId>common-framework</artifactId>
