@@ -17,3 +17,20 @@ _Note:_ If no encryption is wanted, insert: *.password.isencrypted=false.
 ## Changing a Password
  To change a password, the user changes the *.password value to the plain text password. If he wants the password to be automatically encrypted, he removes the *.password.isencrypted property. If he wants the password to be left in plain text, he sets *.password.isencrypted=false.
  All password properties must be of the pattern *.password. All properties of the form *.password must be passwords that are subject to these encryption rules.
+
+## Password Rules
+
+Must consist only of ASCII characters exclamation point('!', 0x21) through tilde ('~', 0x7e).
+Minimum length: 1
+Maximum length: 64
+
+##  Legacy Configuration File Handling
+Legacy configuration files are handled as follows:
+*.password.isplaintext=true means the password is plain text
+*.password.isplaintext=false means the password is base64-encoded (which is now an obsolete representation)
+*.password.isplaintext missing means the password is plain text (at least that's what we'll assume). In this scenario, if the password looks like it might be base64-encoded, a warning is written to the log by ConfigurationPassword.
+
+The property *.password.isplaintext, if present, will determine whether the utility reads the password as plain text (true) or base64-encoded (false). If isplaintext=true was present, the password will be left in plain text, and the isplaintext property will be replaced with isencrypted=false. The property *.password.isplaintext will be removed automatically. Once this property is removed, the config file is no longer considered a legacy file.
+
+ If the property *.password.isplaintext is missing, then the config file is treated as a non-legacy file, handled as described above. For plain text passwords, this will work fine. For base64 encoded passwords, this will produce an invalid encrypted password. When a utility encounters a non-encrypted password that matches the base64-encoded pattern, it will write a warning to the log which should make it easier to troubleshoot this scenario.
+ All *.password.isplaintext properties will be removed. If it does not exist, the isencrypted property will be inserted. *.password.isencrypted properties are not automatically modified.
