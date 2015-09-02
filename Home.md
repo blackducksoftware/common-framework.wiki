@@ -25,7 +25,7 @@ Connector for 7.x SDK:  https://bintray.com/bds/tools/cf-7x-connector/view
 
 * Please continue to [Starting Out](https://github.com/blackducksoftware/common-framework/wiki/Common-Framework:--Starting-out) for implementation details.
 
-* Once you have a working connection, [https://github.com/blackducksoftware/common-framework/wiki/Common-Framework:--Working-with-Protex-Code-Center](work with the SDK directly.)
+* Once you have a working connection, [https://github.com/blackducksoftware/common-framework/wiki/Common-Framework:--Working-with-Protex-&&-Code-Center](use the CF to work with Protex and the SDK)
 
 * If combining with a GWT utility/application, GWT documentation [here](https://github.com/blackducksoftware/common-framework/wiki/Using-Common-Framework-with-GWT).
 
