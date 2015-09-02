@@ -37,15 +37,15 @@ Beyond using the manager for instantiating the Protex or Code Center wrappers yo
 
 We can extend and make our own with a private init and loaded a few custom keys:
 
-`public class MyConfigClass extends ConfigurationManager
+    public class MyConfigClass extends ConfigurationManager
 
 then use the super class getProperty() which is a required property and will throw an Exception.
 
-`projName = getProperty("key");
+    projName = getProperty("key");
 
 or we can use a more advanced, but optional property loader:
 
-`myEmailProtocol.setEmailProtocol(getOptionalProperty("key","smtp", String.class));
+    myEmailProtocol.setEmailProtocol(getOptionalProperty("key","smtp", String.class));
 
 which sets our custom key to the user specified email protocol and a default of 'smtp'.
 
