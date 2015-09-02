@@ -25,3 +25,14 @@ How to make a task trackable (GWT client-side):
 1. In the RPC classes (*Service and *ServiceAsyc classes), replace the single long-running method (say, generateReport()) with two:
     * One to initiate the long-running task (initiateReportGeneration())
     * One to check on progress (checkProgress())
+
+2. In the client:
+    1. Instantiate an instance of AsyncUtils and store it in a class field (async).
+    2. When the user requests the long-running task:
+Call the RPC to initiate the long-running task (generateReport()).
+In the onSuccess() callback, call async.scheduleTask() to schedule the first checkProgress() call. Pass to it an instance of a class that implements ScheduledTask.
+In the runAfterTimer() method of the ScheduledTask object: call the checkProgress() RPC to check progress. In the onSuccess() callback:
+If the result of checkProgress() indicates that the task is not yet done:
+Optionally: call AsyncUtils.generateProgressBarString() to get a crude progress bar string that can be displayed in the UI.
+Call async.scheduleTask() to schedule the next checkProgress() call.
+If the result of checkProgress() indicates that the task is done: process the result.
