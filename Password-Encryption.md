@@ -1,7 +1,10 @@
 ## Prior to Common Framework 1.4.4
 Historically, configuration files supported either clear text or base64-encoded passwords. 
+
 There was an optional property (*.password.isplaintext) that specified how passwords were written in the configuration file: *.password.isplaintext=true declared the password with the same prefix as plain text, *.password.isplaintext=false declared the password as base64-encoded. 
+
 If *.password.isplaintext was omitted, ConfigurationManager tried to deduce whether the password was plain text or base64-encoded, but there is no way to do this with 100% certainty for all passwords. 
+
 How ambiguous passwords were interpreted if *.password.isplaintext was omitted depended on which version of Common Framework was used (that behavior changed over time).
 
 ## Since Common Framework 1.4.4
