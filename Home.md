@@ -14,6 +14,16 @@ The base contains all non-sdk related code and houses the common functionality o
 
 Connectors contain actual SDK connectivity and have dependencies on the Protex and Code Center SDK client/utility jars.  Connectors are currently broken down by major versions of our products.  Currently the 6.x and 7.x versions are separated due to significant differences between the two SDK versions.
 
+## Base common-framework package structure
+
+The Common Framework is organized as follows:
+
+* Soleng.framework.core: GWT-client-compatible classes, including classes shared across GWT-client and other code.
+* Soleng.framework.core.gwt: GWT-client-specific classes (UI widgets, etc.)
+* Soleng.framework.standard: GWT-client-INcompatible classes
+
+All classes added under soleng.framework.core must be GWT-client-compatible. In short, this means using the GWT-compatible subset of Java, documented here: http://www.gwtproject.org/doc/latest/DevGuideCodingBasicsCompatibility.html
+
 ## Usage
 
 As a user you specify which connector you wish to use, they are broken down by major version of our SDK, and the connectors themselves bring in the remaining transitive dependencies.  Libraries for the base and connectors are available on the Black Duck Bintray site and JCenter.  
