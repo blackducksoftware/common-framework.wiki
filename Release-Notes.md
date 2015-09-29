@@ -1,3 +1,8 @@
+## Version 1.5.1
+
+* Separate notification rules from email classes.
+* cf-7x-connector: CodeTreeHelper.getTotalPendingIDCount() now only fetches a single node
+
 ## Version 1.5.0
 
 * First open sourced version.
