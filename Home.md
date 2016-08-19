@@ -2,7 +2,7 @@
 
 [Overview](https://github.com/blackducksoftware/common-framework/wiki/Overview)
 
-[Getting Started](https://github.com/blackducksoftware/common-framework/wiki/Common-Framework:--Starting-out)
+[Starting Out](https://github.com/blackducksoftware/common-framework/wiki/Common-Framework:--Starting-out)
 
 [Configuration Files](https://github.com/blackducksoftware/common-framework/wiki/Configuration-Files)
 
