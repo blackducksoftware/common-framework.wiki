@@ -2,9 +2,11 @@
 
 [Overview](https://github.com/blackducksoftware/common-framework/wiki/Overview)
 
-[Common Framework: Starting out](https://github.com/blackducksoftware/common-framework/wiki/Common-Framework:--Starting-out)
+[Getting Started](https://github.com/blackducksoftware/common-framework/wiki/Common-Framework:--Starting-out)
 
-[Common Framework: Working with Protex & Code Center](https://github.com/blackducksoftware/common-framework/wiki/Common-Framework:--Working-with-Protex-&&-Code-Center)
+[Configuration Files](https://github.com/blackducksoftware/common-framework/wiki/Configuration-Files)
+
+[Working with Protex & Code Center](https://github.com/blackducksoftware/common-framework/wiki/Common-Framework:--Working-with-Protex-&&-Code-Center)
 
 [Default Configuration Manager property keys](https://github.com/blackducksoftware/common-framework/wiki/Default-Configuration-Manager-property-keys)
 
