@@ -6,8 +6,8 @@ As mentioned in the [Starting Out](https://github.com/blackducksoftware/common-f
 
 The syntax of Common Framework configuration files is approximately that of Java Properties files, but differs in the following details:
 
-* Advanced features provided by [Apache Commons Configuration](https://commons.apache.org/proper/commons-configuration/userguide/user_guide.html), the underlying library used to read the configuration files.
-* You should escape (by prefixing with a backslash, '\', character) the following special characters when they appear in a property value:
+* Additional features/capabilities are supported, specifically those provided by [Apache Commons Configuration](https://commons.apache.org/proper/commons-configuration/userguide/user_guide.html), the underlying library used to read the configuration files.
+* Configuration file authors should escape (by prefixing with a backslash, '\', character) the following characters when they appear in a property value:
   * Backslash: \
   * Open and close parentheses: (, )
   * Open and close square bracket: [, ]
