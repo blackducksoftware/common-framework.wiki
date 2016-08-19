@@ -9,7 +9,7 @@ The syntax of Common Framework configuration files is approximately that of Java
 ## Special Characters and Character Escaping
 
 * See the Special Characters and Escaping section in the [Apache Commons Configuration documentation](https://commons.apache.org/proper/commons-configuration/userguide/user_guide.html).
-* In addition to the Apache Commons Configuration processing: The following characters will be UNescaped if they are escaped in a property value. That is, if any of the following characters (in a property value) is preceded by a backslash character (\), that backslash character will be removed as the property value is read (unless the backslash character itself is escaped):
+* In addition to the Apache Commons Configuration processing, in order to maintain backward compatibility with older Common Framework configuration files: The following characters will be UNescaped if they are escaped in a property value within a configuration file. That is, if any of the following characters (in a property value) is preceded by a backslash character (\), that backslash character will be removed as the property value is read (unless the backslash character itself is escaped):
   * Open and close parentheses: (, )
   * Open and close square bracket: [, ]
   * Dollar sign: $
