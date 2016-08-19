@@ -4,11 +4,12 @@ As mentioned in the [Starting Out](https://github.com/blackducksoftware/common-f
 
 ## Configuration File Syntax
 
-The syntax of Common Framework configuration files is approximately that of Java Properties files, but differs in the following details:
+The syntax of Common Framework configuration files is approximately that of Java Properties files. Support for additional features/capabilities is provided by [Apache Commons Configuration](https://commons.apache.org/proper/commons-configuration/userguide/user_guide.html), the underlying library used to read the configuration files.
 
-* Additional features/capabilities are supported, specifically those provided by [Apache Commons Configuration](https://commons.apache.org/proper/commons-configuration/userguide/user_guide.html), the underlying library used to read the configuration files.
-* Configuration file authors should escape (by prefixing with a backslash, '\', character) the following characters when they appear in a property value:
-  * Backslash: \
+## Special Characters and Character Escaping
+
+* See the Special Characters and Escaping section in the [Apache Commons Configuration documentation](https://commons.apache.org/proper/commons-configuration/userguide/user_guide.html).
+* In addition to the Apache Commons Configuration processing: The following characters will be UNescaped if they are escaped in a property value. That is, if they are preceded by a backslash character (\), that backslash character will be removed as the property value is read:
   * Open and close parentheses: (, )
   * Open and close square bracket: [, ]
   * Dollar sign: $
