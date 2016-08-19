@@ -1,3 +1,11 @@
 ## Overview
 
-As mentioned in the [Starting Out](https://github.com/blackducksoftware/common-framework/wiki/Common-Framework:--Starting-out) page, the Common Framework provides support for configuration (.properties) file used to customize applications built on the Common Framework. 
+As mentioned in the [Starting Out](https://github.com/blackducksoftware/common-framework/wiki/Common-Framework:--Starting-out) page, the Common Framework provides support for configuration (.properties) file used to customize applications built on the Common Framework. This page provides details on the syntax of those configration files.
+
+## Configuration File Syntax
+
+The syntax of Common Framework configuration files is approximately that of Java Properties files, but differs in the following details:
+
+* Advanced features provided by [Apache Commons Configuration](https://commons.apache.org/proper/commons-configuration/userguide/user_guide.html), the underlying library used to read the configuration files.
+* TBD
+
